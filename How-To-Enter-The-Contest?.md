@@ -6,7 +6,7 @@ In order to enter the contest officially by getting your system evaluated on our
 
 The image must be publicly available so that our system can pull the container without authentication. But you can/should choose a name for your id and image that does not disclose your identity to avoid having competitors potentially looking and analyzing your image.
 
-2) Send us your team name that you would like to have appear on the leader board, and the URL to the previously pushed docker image.
+2) Send us (andre.martin@tu-dresden.de) your team name that you would like to have appear on the leader board, and the URL to the previously pushed docker image.
 
 ## How does the evaluation system work?
 
