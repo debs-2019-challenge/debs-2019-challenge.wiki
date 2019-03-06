@@ -14,6 +14,6 @@ The system will poll docker hub periodically (every 60s) and check if your image
 
 The evaluation system is the same as the one that you are already using for local testing except that we will use a different data set for the final evaluation.
 
-If you got any questions, please post them in the issue tracker @ https://github.com/debs-2019-challenge/debs-2019-challenge
+If you got any questions, please post them in the issue tracker: https://github.com/debs-2019-challenge/debs-2019-challenge/issues
 
 For local evaluation/testing you can download a docker compose based setup at https://github.com/debs-2019-challenge/debs-2019-challenge. Questions regarding the data set and the evaluation platform should be posted in the issue tracker of the aforementioned git repository.
